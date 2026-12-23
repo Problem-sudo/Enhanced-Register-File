@@ -125,6 +125,10 @@ A self-checking Verilog testbench was developed to validate the functionality of
 
 The testbench compares actual outputs against expected values using a reference model.
 
+
+
+![FIFO Simulation Waveform](assets/Waveform.png)
+
 ## 5. FPGA Synthesis Results
 
 The design was synthesized using **Xilinx Vivado 2018.2**.
