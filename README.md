@@ -127,7 +127,7 @@ The testbench compares actual outputs against expected values using a reference 
 
 
 
-![FIFO Simulation Waveform](assets/Waveform.png)
+![FIFO Simulation Waveform](assets/waveform.png)
 
 ## 5. FPGA Synthesis Results
 
